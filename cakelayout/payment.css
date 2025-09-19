@@ -1,0 +1,166 @@
+   body {
+      font-family: Arial, sans-serif;
+      background: #f8e0a5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      background: #f8e0a5;
+      padding: 20px;
+    }
+
+    /* Title with diamond divider */
+    .section-title {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .title-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 8px 0;
+    }
+
+    .title-divider::before,
+    .title-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #6b4226;
+      max-width: 120px;
+    }
+
+    .diamond {
+      width: 12px;
+      height: 12px;
+      background: #6b4226;
+      transform: rotate(45deg);
+      margin: 0 10px;
+    }
+
+    /* Form Styling */
+    form label {
+      font-weight: bold;
+      display: block;
+      margin: 10px 0 5px;
+      font-size: 14px;
+    }
+
+    form input {
+      width: 50%;
+      padding: 8px;
+      border: 1px solid #999;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .row .form-group {
+      flex: 1;
+    }
+
+    /* Payment Box */
+    .payment-box {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 15px 0;
+      background: #fff;
+    }
+
+    .payment-option {
+      display: flex;
+      align-items: left;
+      margin: 8px 0;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    .payment-option input {
+      margin-right: 10px;
+    }
+
+    .payment-option img {
+      height: 18px;
+      margin-left: 8px;
+    }
+
+    /* Pay Now Button */
+    .pay-btn {
+      width: 100%;
+      background: #6b6226;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .pay-btn:hover {
+      background: #4a3d20;
+    }
+
+     /* Popup container - top right */
+    .popup {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #e9f2eb;
+      color: #3a3939;
+      padding: 15px 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      width: 250px;
+      opacity: 0;
+      transform: translateY(-10px);
+      pointer-events: none;
+      transition: all 0.3s ease;
+    }
+
+    /* visible state */
+    .popup:target {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    /* Close button */
+    .popup .close {
+      position: absolute;
+      top: 5px;
+      right: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+    .popup p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    /* Demo button */
+    .btn {
+      display: inline-block;
+      margin: 50px;
+      padding: 10px 20px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+    }

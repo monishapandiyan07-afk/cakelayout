@@ -1,0 +1,82 @@
+/* ===Snacks==== */
+#snacks{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background: #f9e9be;
+  color: #333;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #5a3a1d;
+  position: relative;
+}
+
+/* Grid */
+.snacks-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.snack-card {
+  background: #fff8e7;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.snack-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.snack-card h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #5a3a1d;
+}
+
+.snack-card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.snack-card button {
+  background: #6b5e3b;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.snack-card button:hover {
+  background: #4c4026;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .snack-card img {
+    height: 130px;
+  }
+}

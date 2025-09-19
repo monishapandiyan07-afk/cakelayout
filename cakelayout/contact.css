@@ -1,0 +1,156 @@
+  .contact {
+      font-family: Arial, sans-serif;
+      background-color: #f9e9be;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: #f9e9be;
+    }
+
+    .container h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .line {
+      width: 100px;
+      height: 1px;
+      background: #6d5c2e;
+      margin: 10px auto;
+      position: relative;
+    }
+
+    .line::after {
+      content: "◆";
+      position: absolute;
+      top: -10px;
+      left: 45%;
+      color: #6d5c2e;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .form-section {
+      display: flex;
+      gap: 30px;
+    }
+
+    .form-left {
+      flex: 2;
+    }
+
+    .form-right {
+      flex: 1;
+      border-left: 1px solid #6d5c2e;
+      padding-left: 20px;
+    }
+
+    .note {
+      font-size: 12px;
+      margin-bottom: 20px;
+      margin-right: 10px;
+    }
+
+    button {
+      background: #6d5c2e;
+      color: white;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: block;
+      margin: auto;
+    }
+
+    button:hover {
+      background: #4a3d20;
+    } 
+         .contact-form {
+      max-width: 400px;
+      margin: auto;
+      background: #f9e9be;
+      padding: 20px;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .form-row .form-group {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      font-size: 14px;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      padding: 8px;
+      border: 1px solid #6b4226;
+      border-radius: 4px;
+      font-size: 14px;
+      outline: none;
+      background: #f9e9be;
+    }
+
+    textarea {
+      height: 100px;
+      resize: none;
+    }
+
+    /* File Upload */
+    .file-upload {
+      margin-top: 10px;
+    }
+
+    .file-upload label {
+      display: inline-block;
+      background: #6b6226;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .file-upload input[type="file"] {
+      display: none;
+    }
+
+    .file-name {
+      font-size: 14px;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    .form-right h3 {
+      margin-top: 0;
+    }
+
+    .contact-info {
+      margin-top: 20px;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    .contact-info i {
+      margin-right: 8px;
+    }
